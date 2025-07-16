@@ -21,6 +21,6 @@ Se desea observar los cambios en el stock y precio de un producto.
 
 ## 🧪 Test
 
-Las clases de test para validar el ejercicio las puedes descargar de [main/src/test/java/es/cresdev/patterns/observer/productos](https://github.com/EmilioCrespoPeran/pattern-designs/tree/main/src/test/java/es/cresdev/patterns/observer/productos)
+Las clases de test para validar el ejercicio las puedes descargar de [src/test/java/es/cresdev/patterns/observer/productos](https://github.com/EmilioCrespoPeran/pattern-designs/tree/main/src/test/java/es/cresdev/patterns/observer/productos)
 
 
