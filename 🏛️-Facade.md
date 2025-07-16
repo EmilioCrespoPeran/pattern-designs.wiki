@@ -16,7 +16,7 @@ En una biblioteca digital hay múltiples servicios: `ServicioLibros`, `ServicioU
 Debe devolver mensajes claros según el estado del proceso.
 
 ## 🛠️ Clases base
-Las clases base para el ejercicio las puedes descargar de [main/src/main/java/es/cresdev/patterns/facade/biblioteca/servicios](https://github.com/EmilioCrespoPeran/pattern-designs/tree/main/src/main/java/es/cresdev/patterns/facade/biblioteca/servicios)
+Las clases base para el ejercicio las puedes descargar de [src/main/java/es/cresdev/patterns/facade/biblioteca/servicios](https://github.com/EmilioCrespoPeran/pattern-designs/tree/main/src/main/java/es/cresdev/patterns/facade/biblioteca/servicios)
 
 ## 🧪 Test
 
